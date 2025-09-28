@@ -1,0 +1,93 @@
+/* --- Global Resets and Variables --- */
+:root {
+    --primary-color: #007bff; /* A nice blue */
+    --secondary-color: #6c757d; /* A dark grey */
+    --background-color: #f8f9fa; /* Light background */
+    --text-color: #343a40; /* Dark text */
+    --light-color: #ffffff; /* White */
+    --max-width: 960px;
+}
+
+/* Apply a global font and remove default margins */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* --- Layout Container --- */
+.container {
+    max-width: var(--max-width);
+    margin: 20px auto; /* Center the container horizontally */
+    padding: 0 20px;
+}
+
+/* --- Header Styling --- */
+.main-header {
+    background: var(--primary-color);
+    color: var(--light-color);
+    padding: 40px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.main-header h1 {
+    margin-top: 0;
+    font-size: 2.5em;
+}
+
+.main-header p {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+/* --- Section Styling --- */
+.content-section {
+    background: var(--light-color);
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px; /* Slightly rounded corners */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.content-section h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+ul {
+    list-style: disc inside;
+    padding-left: 20px;
+}
+
+/* --- Footer Styling --- */
+.main-footer {
+    background: var(--secondary-color);
+    color: var(--light-color);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.main-footer p {
+    margin: 0;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+/* --- Responsive Styling (Optional) --- */
+@media (max-width: 600px) {
+    .main-header h1 {
+        font-size: 2em;
+    }
+
+    .container {
+        margin: 10px auto;
+        padding: 0 10px;
+    }
+}
